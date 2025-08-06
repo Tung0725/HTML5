@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Famous Tourist Destinations in Vietnam</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: linear-gradient(135deg, #f8ffae 0%, #43cea2 100%);
+            margin: 0;
+            color: #222;
+            overflow-x: hidden;
+        }
+
+        .leaf {
+            position: absolute;
+            top: -60px;
+            width: 40px;
+            height: 40px;
+            pointer-events: none;
+            z-index: 2;
+            opacity: 0.85;
+            animation: fall linear forwards;
+            object-fit: contain;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(110vh) rotate(360deg);
+                opacity: 0.7;
+            }
+        }
+
+        header {
+            background: linear-gradient(90deg, #ff512f 0%, #dd2476 100%);
+            color: #fff;
+            padding: 32px 0 16px 0;
+            text-align: center;
+            letter-spacing: 2px;
+            box-shadow: 0 4px 16px rgba(221, 36, 118, 0.15);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            text-shadow: 0 2px 12px #fff7, 0 0 8px #ff512f77;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 32px auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(67, 206, 162, 0.15);
+            padding: 32px 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        section {
+            margin-bottom: 36px;
+        }
+
+        h2 {
+            color: #dd2476;
+            margin-top: 0;
+            font-size: 2rem;
+            letter-spacing: 1px;
+            text-shadow: 0 1px 8px #ff512f33;
+        }
+
+        ul {
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .image-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px;
+            justify-content: center;
+            margin: 32px 0;
+        }
+
+        .image-gallery figure {
+            margin: 0;
+            text-align: center;
+            max-width: 320px;
+            position: relative;
+            padding: 18px 12px 12px 12px;
+            background: linear-gradient(135deg, #fffbe6 60%, #ffe3fa 100%);
+            border-radius: 18px;
+            box-shadow: 0 4px 24px #ff512f22, 0 2px 8px #43cea222;
+            overflow: visible;
+        }
+
+        .image-gallery img {
+            width: 100%;
+            height: auto;
+            max-width: 300px;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px #43cea255, 0 2px 8px #dd247655;
+            border: 4px solid #fff;
+            position: relative;
+            z-index: 2;
+        }
+
+        .image-gallery figcaption {
+            font-size: 1.08rem;
+            color: #ff512f;
+            margin-top: 12px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-shadow: 0 1px 8px #ffe3fa88;
+        }
+
+        a {
+            color: #43cea2;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.2s;
+        }
+
+        a:hover {
+            color: #dd2476;
+            text-decoration: underline;
+        }
+
+        footer {
+            background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%);
+            color: #fff;
+            text-align: center;
+            padding: 18px 0 10px 0;
+            border-radius: 0 0 18px 18px;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+            margin-top: 32px;
+            box-shadow: 0 -2px 16px #185a9d33;
+        }
+
+        /* Responsive */
+        @media (max-width: 800px) {
+            main {
+                padding: 16px 4vw;
+            }
+
+            .image-gallery {
+                flex-direction: column;
+                gap: 24px;
+            }
+        }
+
+        #leaf-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="leaf-bg"></div>
+    <header>
+        <h1>Famous Tourist Destinations in Vietnam</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Introduction</h2>
+            <p>Vietnam is a captivating destination with stunning landscapes, rich culture, and a vibrant history. Below
+                are three must-visit places.</p>
+        </section>
+        <section>
+            <h2>Top Destinations</h2>
+            <ul>
+                <li>Ha Long Bay: A UNESCO World Heritage Site with thousands of limestone islands and emerald waters.
+                </li>
+                <li>Hoi An: A charming ancient town known for its historic architecture, colorful lanterns, and vibrant
+                    culture.</li>
+                <li>Phong Nha - Ke Bang: A national park with spectacular caves, including Son Doong, the world’s
+                    largest cave.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Images</h2>
+            <div class="image-gallery">
+                <figure>
+                    <img src="https://cdn.pixabay.com/photo/2021/11/02/02/01/ha-long-6762301_1280.jpg"
+                        alt="Ha Long Bay with limestone islands and emerald water">
+                    <figcaption>Ha Long Bay’s limestone islands</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://cdn.pixabay.com/photo/2022/10/06/03/45/hoi-an-7501885_1280.jpg"
+                        alt="Hoi An ancient town with colorful lanterns and historic buildings">
+                    <figcaption>Hoi An’s colorful lanterns</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://images.pexels.com/photos/4732409/pexels-photo-4732409.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+                        alt="Phong Nha cave with sparkling stalactites and an underground river">
+                    <figcaption>Phong Nha’s stunning caves</figcaption>
+                </figure>
+            </div>
+        </section>
+        <section>
+            <h2>Learn More</h2>
+            <p>For more about Vietnam tourism, visit <a href="https://en.wikipedia.org/wiki/Tourism_in_Vietnam"
+                    target="_blank">Wikipedia</a>.</p>
+        </section>
+    </main>
+    <footer>
+        <p>Created by Nguyen Duy Tùng - 2023</p>
+    </footer>
+    <script>
+        // Hiệu ứng lá rơi vào background
+        const leafImages = [
+            "data:image/jpeg;base64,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",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDhLiJxMprWYT5VcwmsphLH_eHtnMxjzd2Eg&s",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYZ0OMNsmbClS0qbkS4k3IMe0ewv288FL71g&s"
+        ];
+        function createLeaf() {
+            const leaf = document.createElement('img');
+            leaf.src = leafImages[Math.floor(Math.random() * leafImages.length)];
+            leaf.className = 'leaf';
+            leaf.style.left = Math.random() * (window.innerWidth - 40) + 'px';
+            leaf.style.animationDuration = (3 + Math.random() * 4) + 's';
+            leaf.style.transform = `rotate(${Math.random() * 360}deg)`;
+            document.getElementById('leaf-bg').appendChild(leaf);
+            setTimeout(() => leaf.remove(), 7000);
+        }
+        setInterval(createLeaf, 500);
+    </script>
+</body>
+
+</html>
